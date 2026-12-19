@@ -1,0 +1,21 @@
+name: call_history_keeper
+description: "سجل مكالماتي — نسخة خاصة من سجل المكالمات تفضل موجودة حتى لو اتمسحت من سجل الهاتف"
+publish_to: "none"
+version: 1.0.2+3
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
